@@ -1,5 +1,5 @@
 # Documentation of BlueSpruce
-##Printing
+## Printing
 Use the print; function to print strings, variables, or math results.
 
 Example usage: `print Hello World!;`
