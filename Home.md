@@ -1,5 +1,5 @@
 # Documentation of BlueSpruce
-##[Printing](https://github.com/TypeCMD/BlueSpruce/wiki/Print)
+## [Printing](https://github.com/TypeCMD/BlueSpruce/wiki/Print)
 ## Variables
 Using the let; function allows saving of numbers.
 
