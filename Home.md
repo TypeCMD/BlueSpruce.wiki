@@ -1,10 +1,5 @@
 # Documentation of BlueSpruce
-## Printing
-Use the print; function to print strings, variables, or math results.
-
-Example usage: `print Hello World!;`
-
-Example result: `Hello World!`
+[Printing](https://github.com/TypeCMD/BlueSpruce/wiki/Print)
 ## Variables
 Using the let; function allows saving of numbers.
 
